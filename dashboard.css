@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0px 10px 50px;
+}
+.sidebar {
+  background-color: black;
+  color: white;
+  width: 450px;
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  border-radius: 15px;
+  padding: 20px 10px;
+}
+.maindiv {
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.sidediv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 10px;
+}
+.block-div {
+  display: flex;
+  margin-bottom: 25px;
+  
+}
+.block {
+  width: 30px;
+}
+.icon {
+  border-radius: 8px;
+  background-color: rgb(40, 40, 40);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.icons {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  transition: 0.4s;
+  cursor: pointer;
+}
+.icons:hover,
+.divtypes:hover {
+  background-color: rgb(40, 40, 40);
+}
+.dashboard-div{
+  display: flex;
+  justify-content: space-between;
+  justify-items: center;
+  align-items: center;
+  height: 40px;
+  margin-bottom: 10px;
+}
+.lesser-than{
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+.lesser-than:hover{
+  background-color: rgb(40, 40, 40);
+}
+.dashboard {
+  font-weight: bold;
+  font-size: 20px;
+}
+.search {
+  background-color: transparent;
+  border: 0.005px solid rgba(167, 165, 165, 0.5);
+  flex: auto;
+  border-radius: 8px;
+  font-weight: 520;
+  padding: 7px 5px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: white;
+}
+.types {
+  font-size: 16px;
+  color: grey;
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding: 0 15px;
+}
+.divtypes {
+  font-size: 16px;
+  font-weight: 550;
+  display: flex;
+  flex-direction: row;
+  height: 40px;
+  padding: 0 10px;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.4s;
+}
+.divtypes-overview {
+  display: flex;
+  flex: auto;
+  flex-direction: row;
+  padding: 10px 15px;
+  background-color: rgb(40, 40, 40);
+  border-radius: 10px;
+}
+.overview-div {
+  width: 40px;
+}
+.overview {
+  font-size: 16px;
+  font-weight: 550;
+}
+.executive-icon {
+  width: 40px;
+}
+.executive {
+  width: 240px;
+}
+
+
